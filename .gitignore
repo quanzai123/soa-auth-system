@@ -1,0 +1,62 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# OS / Editor files
+.DS_Store
+*.log
+.env
+application-local.yml
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Seminar, Presentation & Internal Notes (NEVER commit to code repo)
+*thuyet_trinh*
+*kich_ban*
+*seminar*
+*presentation*
+*demo*
+*bao_cao*
+*.pdf
+!1_SLIDE_THUYET_TRINH_SEMINAR.pdf
+*.zip
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.key
+*.mp4
+*.mov
+*ket_qua*
+*result*
+*.sh
+*.py
+*.sql
