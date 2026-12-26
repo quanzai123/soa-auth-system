@@ -17,8 +17,9 @@
 
 ---
 
-## 📊 Slide Thuyết Trình Seminar
+## 🎬 Video & Slide Thuyết Trình Seminar
 
+* **Video thuyết trình Seminar (`videoSeminar.mov`):** https://drive.google.com/file/d/1nO8uDSKxkExhXOrBgBhsLTRBTgB8xGoK/view?usp=share_link
 * **Slide trình chiếu chính thức (PDF 16:9):** [`1_SLIDE_THUYET_TRINH_SEMINAR.pdf`](1_SLIDE_THUYET_TRINH_SEMINAR.pdf)
 
 ---
